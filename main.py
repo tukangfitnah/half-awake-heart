@@ -19,6 +19,7 @@ import os
 import sys
 from pathlib import Path
 
+# One eye open, heart sideways: the whole joke, frozen before the yawn ends.
 PICTURE = Path(__file__).resolve().parent / "owl.jpg"
 MAX_BYTES = 1_048_576  # the gate's 1 MiB cap
 
